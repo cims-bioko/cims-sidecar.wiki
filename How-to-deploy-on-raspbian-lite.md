@@ -1,4 +1,4 @@
-Disable IPv4 by editing /boot/cmdline.txt and adding the following at the end of the line:
+IP6 link addresses cause issues resolving a usable address to some clients, so disable IPv4 by editing /boot/cmdline.txt and adding the following at the end of the line:
 
 ```
 ipv6.disable=1
