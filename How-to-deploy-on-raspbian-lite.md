@@ -24,7 +24,7 @@ app.download.password=<password>
 Start the service:
 
 ```
-java -jar cims-sidecar-1.4-SNAPSHOT.jar
+java -jar cims-sidecar-<version>.jar
 ```
 
 Publish the service using a static avahi file /etc/avahi/services/sidecar.service:
